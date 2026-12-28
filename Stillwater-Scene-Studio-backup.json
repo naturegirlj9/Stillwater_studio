@@ -1,0 +1,187 @@
+{
+  "threads": [
+    "Voss treasure mystery",
+    "Canoe recon",
+    "County records",
+    "Annelise scanning",
+    "Tom & Stacy relationship",
+    "Up the River / permit",
+    "Dale & Wanda",
+    "Community / game night"
+  ],
+  "scenes": [
+    {
+      "id": "6z7uvnzu1",
+      "title": "Asks Max about Fred signing",
+      "status": "drafted",
+      "characters": [
+        "Fred",
+        "max",
+        "stacy"
+      ],
+      "location": "The county",
+      "thread": "Voss treasure mystery",
+      "sequence": "",
+      "content": "Stacy was at County because Annelise wanted to show her something. It was Thursday and the library didn’t open until 3. Stacy’s free time during regular business hours was very limited. The thought made her restless. The library needed at least one more employee. Even if it was a part-time school kid. Stacy would be willing to come and lock up each night if it meant having more time..with Tom.  She rolled her eyes. Her life was fine before he came along, making her happy, giving her hope for the future. Damn him, who did he think he was? Stacy laughed at herself.\n\n“Hi, Max,” Stacy called as she passed the counter. She heard his reply but it was muffled. Perhaps he was eating lunch. \n\nAnnelise sat at the table Max had cleared for her. There was a scanner and a laptop where Annelise did her scanning. \n\nShe wore a suit with a skirt in a style that Stacy thought of as “First Lady Clothes”. A jacket with either a skirt or matching pants, the jacket usually thick enough to be lined. This suit had a red skirt and lighter-colored red jacket with a rose motif on the lapel. It looked very nice on her, Stacy thought. \n\nWhen Annelise saw Stacy she smiled up at her. Since she was on the short side, she usually had to look up to talk to Stacy unless they were both seated. \n“Hello, dear, how are you today?”\n“Good. Tired. Ready to retire,” Stacy smiled. \nAnnelise looked concerned. “Well, you may be-“\n“I don’t really want to retire, i just want more time off.” She couldn’t let Annelise think she would quit her job if she and Tom moved in together permanently or got married.\n“Oh yes, being the only employee would be difficult. Sit down dear.”",
+      "notes": "Annelise has found something. Stacy asks Max about her brother signing the sheet.",
+      "source": "Stacy asks Max"
+    },
+    {
+      "id": "seed-1",
+      "title": "Canoe reconnaissance and campsite",
+      "characters": [
+        "Stacy",
+        "Tom"
+      ],
+      "location": "River crossing / Voss property",
+      "thread": "Canoe recon",
+      "sequence": "After early river investigation; before county discovery",
+      "status": "placed",
+      "content": "Tom and Stacy cross by canoe, find the abandoned campsite, inspect the pup tent and discover the Trowbridge-marked binoculars. They leave the binoculars to avoid alerting her family. Confirm what the characters already know before pasting.",
+      "notes": "Known beat summary, not manuscript text. Compare against the controlling draft and recovered pup-tent scene.",
+      "source": "Story planning notes"
+    },
+    {
+      "id": "seed-2",
+      "title": "County sign-in discovery",
+      "characters": [
+        "Stacy",
+        "Max",
+        "Fred",
+        "Dale"
+      ],
+      "location": "County records office",
+      "thread": "County records",
+      "sequence": "Shortly after canoe recon",
+      "status": "placed",
+      "content": "Stacy checks Voss and Zebulon files and notices Fred signed out material three months before Dale. Max had written down her name on her previous visit. How much Fred knew remains unresolved.",
+      "notes": "Check exact visit order and dialogue before placing.",
+      "source": "Story planning notes"
+    },
+    {
+      "id": "seed-3",
+      "title": "Annelise volunteers to scan",
+      "characters": [
+        "Annelise",
+        "Stacy",
+        "Max"
+      ],
+      "location": "County records / library",
+      "thread": "Annelise scanning",
+      "sequence": "After initial county records visit",
+      "status": "placed",
+      "content": "Annelise volunteers a few hours weekly to scan older county records. Stacy can help establish item names and accession conventions. Annelise may casually remember a pattern or visitor without realizing it is a clue.",
+      "notes": "Avoid using scanning as instant access to material that would not realistically be available.",
+      "source": "Story planning notes"
+    },
+    {
+      "id": "seed-4",
+      "title": "Morning after / waffles and eggs",
+      "characters": [
+        "Tom",
+        "Stacy"
+      ],
+      "location": "Stacy’s kitchen",
+      "thread": "Tom & Stacy relationship",
+      "sequence": "After intimacy; before next investigation",
+      "status": "placed",
+      "content": "Breakfast: waffles, sausage, eggs, coffee. Tom embraces Stacy from behind. He worries about his outfitting permit and wonders whether she would move downstate with him if Up the River Too fails.",
+      "notes": "Tom’s private doubt, not a confirmed future decision. Source is a summarized beat; paste exact authored prose separately.",
+      "source": "Story planning notes"
+    },
+    {
+      "id": "seed-5",
+      "title": "Trowbridge house fallout",
+      "characters": [
+        "Tom",
+        "Stacy",
+        "Trowbridge"
+      ],
+      "location": "Trowbridge house / truck",
+      "thread": "Tom & Stacy relationship",
+      "sequence": "After breakfast, before later pizza beat — proposed",
+      "status": "placed",
+      "content": "Tom takes Stacy away from her father’s house rather than lose control. In the truck he apologizes. He says the trigger was the comment that she could not have children; the deeper trigger was her father sexualizing her, which Tom does not tell Stacy.",
+      "notes": "Possible insertion placement only; infertility scene may need careful chronological checking.",
+      "source": "Story planning notes"
+    },
+    {
+      "id": "seed-6",
+      "title": "Dale at treasure unveiling",
+      "characters": [
+        "Dale",
+        "Stacy",
+        "Tom"
+      ],
+      "location": "Treasure unveiling",
+      "thread": "Voss treasure mystery",
+      "sequence": "Late treasure resolution",
+      "status": "drafted",
+      "content": "Dale appears at the unveiling with a black eye. Stacy looks at Tom; Tom winks. Dale is a bad husband, not the murderer. The Vosses retain the treasure.",
+      "notes": "Future planned beat, not verified as drafted manuscript prose.",
+      "source": "Story planning notes"
+    }
+  ],
+  "clues": [
+    {
+      "id": "c1",
+      "title": "Trowbridge name etched on binoculars",
+      "thread": "Canoe recon",
+      "state": "open",
+      "plant": "Pup tent at abandoned campsite",
+      "payoff": "Who brought the binoculars and who returned to watch the Voss property?",
+      "note": "Stacy and Tom leave them in place."
+    },
+    {
+      "id": "c2",
+      "title": "Fred’s earlier records visit",
+      "thread": "County records",
+      "state": "open",
+      "plant": "Paper county sign-in sheet",
+      "payoff": "Why did Fred consult the Voss materials before Dale?",
+      "note": "Fred precedes Dale by about three months."
+    },
+    {
+      "id": "c3",
+      "title": "Eric may see Fred’s name",
+      "thread": "Voss treasure mystery",
+      "state": "open",
+      "plant": "Eric visits county records",
+      "payoff": "Eric’s interest may tip Max or Stacy off to repeat visits.",
+      "note": "Alternative delivery paths; do not canonize without a decision."
+    },
+    {
+      "id": "c4",
+      "title": "Annelise recalls a scanning detail",
+      "thread": "Annelise scanning",
+      "state": "open",
+      "plant": "Volunteer scanning and accession naming",
+      "payoff": "Annelise notices a repeat name, old description, or odd filing pattern.",
+      "note": "Use an ordinary observation, not a miraculous discovery."
+    },
+    {
+      "id": "c5",
+      "title": "Permit uncertainty",
+      "thread": "Up the River / permit",
+      "state": "open",
+      "plant": "Tom’s business plan",
+      "payoff": "What will Tom do if the outfitter permit cannot be secured?",
+      "note": "Separate business stakes from Stacy’s choices."
+    },
+    {
+      "id": "c6",
+      "title": "Voss access agreement and winch",
+      "thread": "Voss treasure mystery",
+      "state": "open",
+      "plant": "Route, trailer, gate and access terms",
+      "payoff": "Stacy participates in the recovery; Voss family retains ownership.",
+      "note": "Check final winch variant before marking resolved."
+    }
+  ],
+  "manuscript": "",
+  "manuscriptTitle": "Stillwater Full Dec 24",
+  "active": "settings",
+  "bridge": "<div class=\"step\"><strong>1. Hold the campsite discovery in memory</strong>Stacy and Tom leave the Trowbridge-marked binoculars where they found them. Let that unresolved identity question follow them.</div><div class=\"step\"><strong>2. Give Stacy a normal reason to revisit county records</strong>Max can mention renewed interest in the Voss property or a sign-in anomaly. Keep the paper log natural to a small county office.</div><div class=\"step\"><strong>3. Let the sign-in sheet deliver one new fact</strong>Stacy notices Fred consulted the file three months before Dale. Do not answer why yet.</div><div class=\"step\"><strong>4. Let Annelise create the next opportunity, not the answer</strong>During routine volunteer scanning, she mentions a name, document grouping, or visitor detail that Stacy knows matters.</div><div class=\"step\"><strong>5. End with a targeted next question</strong>Did Fred visit county records because of the treasure, because of Trowbridge, or on someone else's instructions?</div>",
+  "bridgeTitle": "Next clue: Fred’s county visit",
+  "compareId": "seed-5"
+}
